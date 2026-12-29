@@ -1,6 +1,6 @@
 # Hi, I'm Mathias Bruflot 👋
 
-> Computer science student at the University of Bergen (UiB) — building things and learning along the way.
+> Computer science student at the University of Bergen (UiB).
 
 ---
 
